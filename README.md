@@ -53,3 +53,13 @@ El trabajo permite integrar SQL y Power BI para transformar datos en informació
 Florencia Tarulli
 
 Proyecto realizado como parte de la formación en Data Analytics.
+## Resultados principales del análisis SQL
+
+En el análisis correspondiente a marzo de 2024 se obtuvieron los siguientes resultados:
+
+- Facturación total: $6.444.
+- Cantidad de pedidos: 10.
+- Ticket promedio: $644,40.
+- Producto con mayor facturación: ID 1, con $3.600, equivalente al 55,9% de las ventas totales.
+
+Estos resultados permiten identificar los productos con mayor participación en la facturación y aportan información para la toma de decisiones comerciales.
