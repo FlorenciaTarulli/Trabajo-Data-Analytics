@@ -1,1 +1,55 @@
+# RetailPro – Proyecto de Data Analytics
 
+## Descripción
+
+RetailPro es un proyecto de análisis de datos orientado a estudiar el comportamiento comercial de una empresa, utilizando información de ventas, clientes, productos y categorías.
+
+El objetivo es organizar los datos, realizar consultas SQL y desarrollar análisis que permitan obtener información útil para la toma de decisiones.
+
+## Objetivos
+
+- Analizar la facturación y el comportamiento de las ventas.
+- Identificar los productos con mayor facturación.
+- Relacionar información de clientes, productos y categorías.
+- Preparar los datos para su visualización.
+- Construir indicadores y medidas para el análisis comercial.
+
+## Herramientas utilizadas
+
+- SQL Server.
+- SQL Server Management Studio (SSMS).
+- Power BI.
+- DAX.
+- GitHub.
+
+## Archivos del proyecto
+
+- `ventas_tech_db.sql`: creación y carga de la base de datos.
+- `m4_consultas_negocio.sql`: consultas de análisis comercial.
+- `m5_consultas_joins.sql`: consultas para relacionar las tablas.
+- `Pipeline_ETL_Tarulli_Florencia.pbix`: archivo de Power BI del proyecto.
+
+## Cómo ejecutar los scripts SQL
+
+1. Abrir SQL Server Management Studio.
+2. Conectarse al servidor de SQL Server.
+3. Abrir el archivo `ventas_tech_db.sql`.
+4. Ejecutar el script para crear y cargar la base de datos.
+5. Abrir y ejecutar `m4_consultas_negocio.sql` para analizar los resultados comerciales.
+6. Ejecutar `m5_consultas_joins.sql` para consultar información relacionada entre las tablas.
+
+## Análisis en Power BI
+
+El proyecto utiliza Power BI para preparar y visualizar la información comercial.
+
+Se desarrollaron relaciones entre tablas, medidas DAX e indicadores para analizar las ventas, los resultados acumulados y la comparación entre períodos.
+
+## Resultado del proyecto
+
+El trabajo permite integrar SQL y Power BI para transformar datos en información útil para el análisis comercial y la toma de decisiones.
+
+## Autora
+
+Florencia Tarulli
+
+Proyecto realizado como parte de la formación en Data Analytics.
