@@ -75,3 +75,14 @@ El proyecto utiliza un modelo relacional compuesto por cinco tablas principales:
 - **Ventas:** registra las operaciones comerciales realizadas.
 
 Las relaciones entre estas tablas permiten integrar la información y realizar consultas para analizar las ventas desde distintas perspectivas.
+
+## Próximos pasos
+
+Como continuación del proyecto, se propone:
+
+- Ampliar el análisis incorporando nuevos períodos de ventas.
+- Profundizar el análisis por región, categoría y canal de venta.
+- Mejorar las visualizaciones del dashboard en Power BI.
+- Utilizar los indicadores obtenidos para identificar oportunidades de mejora comercial.
+
+El objetivo es seguir desarrollando el proyecto para obtener información cada vez más completa y útil para la toma de decisiones.
