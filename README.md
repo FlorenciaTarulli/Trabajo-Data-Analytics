@@ -63,3 +63,15 @@ En el análisis correspondiente a marzo de 2024 se obtuvieron los siguientes res
 - Producto con mayor facturación: ID 1, con $3.600, equivalente al 55,9% de las ventas totales.
 
 Estos resultados permiten identificar los productos con mayor participación en la facturación y aportan información para la toma de decisiones comerciales.
+
+## Modelo de datos
+
+El proyecto utiliza un modelo relacional compuesto por cinco tablas principales:
+
+- **Clientes:** contiene la información de los clientes.
+- **Categorías:** organiza los productos por tipo.
+- **Productos:** almacena los datos y precios de los productos.
+- **Territorios:** identifica las regiones y zonas de venta.
+- **Ventas:** registra las operaciones comerciales realizadas.
+
+Las relaciones entre estas tablas permiten integrar la información y realizar consultas para analizar las ventas desde distintas perspectivas.
